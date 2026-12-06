@@ -165,7 +165,6 @@ SECTIONPROPERTIES_FUNCS = {
     "سيكتيونبروبيرتيس_بر_ليبراري_بريميتيف_سيكتيونس_سيركولار_سيكتيون_حسب_اري": "sectionproperties.pre.library.primitive_sections.circular_section_by_area",
     "سيكتيونبروبيرتيس_بر_ليبراري_بريميتيف_سيكتيونس_كروسيفورم_سيكتيون": "sectionproperties.pre.library.primitive_sections.cruciform_section",
     "سيكتيونبروبيرتيس_بر_ليبراري_بريميتيف_سيكتيونس_يليبتيكال_سيكتيون": "sectionproperties.pre.library.primitive_sections.elliptical_section",
-    "سيكتيونبروبيرتيس_بر_ليبراري_تيمبير_سيكتيونس_كلت_ريكتانجولار_سيكتيون": "sectionproperties.pre.library.timber_sections.clt_rectangular_section",
     "سيكتيونبروبيرتيس_بر_ليبراري_ستيل_سيكتيونس_انجل_سيكتيون": "sectionproperties.pre.library.steel_sections.angle_section",
     "سيكتيونبروبيرتيس_بر_ليبراري_ستيل_سيكتيونس_بوكس_جيردير_سيكتيون": "sectionproperties.pre.library.steel_sections.box_girder_section",
     "سيكتيونبروبيرتيس_بر_ليبراري_ستيل_سيكتيونس_بولب_سيكتيون": "sectionproperties.pre.library.steel_sections.bulb_section",
@@ -259,7 +258,7 @@ SECTIONPROPERTIES_CONSTS = {
     "سيكتيونبروبيرتيس_بوست_فيبر_TYPE_تشيكينج": "sectionproperties.post.fibre.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['sectionproperties', 'sectionproperties.analysis.fea', 'sectionproperties.analysis.plastic_section', 'sectionproperties.analysis.section', 'sectionproperties.analysis.solver', 'sectionproperties.post.fibre', 'sectionproperties.post.post', 'sectionproperties.post.stress_post', 'sectionproperties.pre.bisect_section', 'sectionproperties.pre.geometry', 'sectionproperties.pre.library.bridge_sections', 'sectionproperties.pre.library.concrete_sections', 'sectionproperties.pre.library.nastran_sections', 'sectionproperties.pre.library.primitive_sections', 'sectionproperties.pre.library.steel_sections', 'sectionproperties.pre.library.timber_sections', 'sectionproperties.pre.library.utils', 'sectionproperties.pre.pre']
+IMPORT_MODULES = ["sectionproperties", "sectionproperties.analysis.fea", "sectionproperties.analysis.plastic_section", "sectionproperties.analysis.section", "sectionproperties.analysis.solver", "sectionproperties.post.fibre", "sectionproperties.post.post", "sectionproperties.post.stress_post", "sectionproperties.pre.bisect_section", "sectionproperties.pre.geometry", "sectionproperties.pre.library.bridge_sections", "sectionproperties.pre.library.concrete_sections", "sectionproperties.pre.library.nastran_sections", "sectionproperties.pre.library.primitive_sections", "sectionproperties.pre.library.steel_sections", "sectionproperties.pre.library.utils", "sectionproperties.pre.pre"]
 IMPORT_CHECK = r"(?<![\w.])(?:sectionproperties)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
