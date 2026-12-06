@@ -1,0 +1,30 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "سيكتيونبروبيرتيس_بر_ليبراري_تيمبير_سيكتيونس_كلت_ريكتانجولار_سيكتيون",
+   "path": "sectionproperties.pre.library.timber_sections.clt_rectangular_section"
+  }
+ ],
+ "words_after": 244,
+ "funcs": 234,
+ "consts": 10,
+ "import_modules": [
+  "sectionproperties",
+  "sectionproperties.analysis.fea",
+  "sectionproperties.analysis.plastic_section",
+  "sectionproperties.analysis.section",
+  "sectionproperties.analysis.solver",
+  "sectionproperties.post.fibre",
+  "sectionproperties.post.post",
+  "sectionproperties.post.stress_post",
+  "sectionproperties.pre.bisect_section",
+  "sectionproperties.pre.geometry",
+  "sectionproperties.pre.library.bridge_sections",
+  "sectionproperties.pre.library.concrete_sections",
+  "sectionproperties.pre.library.nastran_sections",
+  "sectionproperties.pre.library.primitive_sections",
+  "sectionproperties.pre.library.steel_sections",
+  "sectionproperties.pre.library.utils",
+  "sectionproperties.pre.pre"
+ ]
+}
