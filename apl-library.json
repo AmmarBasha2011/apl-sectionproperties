@@ -1,0 +1,20 @@
+{
+  "name": "sectionproperties",
+  "package": "sectionproperties",
+  "version": "1.0.0",
+  "title": "مكتبة sectionproperties — مكتبة sectionproperties للغة APL للغة APL",
+  "description": "مكتبة sectionproperties للغة APL. كلمات عربية للغة APL تلف حزمة sectionproperties.",
+  "entry": "sectionproperties_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sectionproperties"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sectionproperties"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sectionproperties"
+}
