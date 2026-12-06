@@ -24,7 +24,7 @@ pip install sectionproperties
 
 ## الكلمات اللي بتضيفها
 
-**245 عنصراً عربياً** (الدوال: 235، الثوابت: 10).
+**244 عنصراً عربياً** (الدوال: 234، الثوابت: 10).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -184,7 +184,6 @@ pip install sectionproperties
 | `سيكتيونبروبيرتيس_بر_ليبراري_بريميتيف_سيكتيونس_سيركولار_سيكتيون_حسب_اري` | `sectionproperties.pre.library.primitive_sections.circular_section_by_area` | دالة |
 | `سيكتيونبروبيرتيس_بر_ليبراري_بريميتيف_سيكتيونس_كروسيفورم_سيكتيون` | `sectionproperties.pre.library.primitive_sections.cruciform_section` | دالة |
 | `سيكتيونبروبيرتيس_بر_ليبراري_بريميتيف_سيكتيونس_يليبتيكال_سيكتيون` | `sectionproperties.pre.library.primitive_sections.elliptical_section` | دالة |
-| `سيكتيونبروبيرتيس_بر_ليبراري_تيمبير_سيكتيونس_كلت_ريكتانجولار_سيكتيون` | `sectionproperties.pre.library.timber_sections.clt_rectangular_section` | دالة |
 | `سيكتيونبروبيرتيس_بر_ليبراري_ستيل_سيكتيونس_انجل_سيكتيون` | `sectionproperties.pre.library.steel_sections.angle_section` | دالة |
 | `سيكتيونبروبيرتيس_بر_ليبراري_ستيل_سيكتيونس_بوكس_جيردير_سيكتيون` | `sectionproperties.pre.library.steel_sections.box_girder_section` | دالة |
 | `سيكتيونبروبيرتيس_بر_ليبراري_ستيل_سيكتيونس_بولب_سيكتيون` | `sectionproperties.pre.library.steel_sections.bulb_section` | دالة |
