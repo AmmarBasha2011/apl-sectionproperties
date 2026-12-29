@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة sectionproperties للغة APL
 
 مكتبة sectionproperties للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sectionproperties`.
